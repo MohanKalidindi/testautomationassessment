@@ -1,0 +1,13 @@
+{
+  "title": "Checkers - Games for the Brain",
+  "startGameMessage": "Select an orange piece to move.",
+  "takeBluePieceMessage": "Click on your orange piece, then click where you want to move it.",
+  "orangeMoves": [
+    { "initial": 62, "final": 73 },
+    { "initial": 71, "final": 62 },
+    { "initial": 60, "final": 71 },
+    { "initial": 22, "final": 13 },
+    { "initial": 42, "final": 24 }
+  ],
+  "blueMove": 75
+}
